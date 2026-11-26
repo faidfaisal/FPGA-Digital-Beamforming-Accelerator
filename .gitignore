@@ -1,0 +1,25 @@
+# Build outputs
+build/
+obj_dir/
+tests/vectors/
+
+# Vivado / XSim
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.dcp
+*.str
+vivado*.backup.*
+
+# Waves
+*.vcd
+*.fst
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
