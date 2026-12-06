@@ -6,14 +6,6 @@
 
 *Steer a sensor array electronically: no moving parts, one beam sample per clock.*
 
-[![CI](https://github.com/faidfaisal/fpga-digital-beamformer/actions/workflows/ci.yml/badge.svg)](https://github.com/faidfaisal/fpga-digital-beamformer/actions/workflows/ci.yml)
-![SystemVerilog](https://img.shields.io/badge/RTL-SystemVerilog-8B5CF6?style=flat-square)
-![Vivado](https://img.shields.io/badge/Xilinx-Vivado-E01F27?style=flat-square&logo=xilinx&logoColor=white)
-![Verilator](https://img.shields.io/badge/Sim-Verilator%20%7C%20XSim-06B6D4?style=flat-square)
-![Python](https://img.shields.io/badge/Golden%20model-Python%20%2B%20NumPy-3776AB?style=flat-square&logo=python&logoColor=white)
-![AXI](https://img.shields.io/badge/Interfaces-AXI4--Stream%20%7C%20AXI4--Lite-F59E0B?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
-
 <img src="docs/img/polar_steering.png" width="620" alt="Beam steering polar plot"/>
 
 [Overview](#overview) •
