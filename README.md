@@ -299,7 +299,4 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-**Faid Faisal** · Computer Engineering @ Stony Brook University
-[GitHub](https://github.com/faidfaisal)
-
 </div>
